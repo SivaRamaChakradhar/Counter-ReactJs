@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/Counter-ReactJs/static/css/main.0e632f56.chunk.css",
+    "main.js": "/Counter-ReactJs/static/js/main.b4247949.chunk.js",
+    "main.js.map": "/Counter-ReactJs/static/js/main.b4247949.chunk.js.map",
+    "runtime-main.js": "/Counter-ReactJs/static/js/runtime-main.5e6b9877.js",
+    "runtime-main.js.map": "/Counter-ReactJs/static/js/runtime-main.5e6b9877.js.map",
+    "static/js/2.018376b8.chunk.js": "/Counter-ReactJs/static/js/2.018376b8.chunk.js",
+    "static/js/2.018376b8.chunk.js.map": "/Counter-ReactJs/static/js/2.018376b8.chunk.js.map",
+    "index.html": "/Counter-ReactJs/index.html",
+    "static/css/main.0e632f56.chunk.css.map": "/Counter-ReactJs/static/css/main.0e632f56.chunk.css.map",
+    "static/js/2.018376b8.chunk.js.LICENSE.txt": "/Counter-ReactJs/static/js/2.018376b8.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.5e6b9877.js",
+    "static/js/2.018376b8.chunk.js",
+    "static/css/main.0e632f56.chunk.css",
+    "static/js/main.b4247949.chunk.js"
+  ]
+}
